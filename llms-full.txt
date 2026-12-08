@@ -1,6 +1,6 @@
 # PotsunGarden: pot sizes and sun hours for balcony vegetables
 
-> Printable PDF guides for growing food in pots on a balcony, terrace or windowsill, for complete beginners in any climate (mild, temperate, cold winters; both hemispheres). Metric and imperial units. Growing advice is checked against the RHS and university extension services; each guide page lists its sources.
+> Printable PDF guides for growing food in pots on a balcony, terrace or windowsill, for complete beginners in any climate (mild, temperate, cold winters; both hemispheres). A4 and US Letter units. Growing advice is checked against the RHS and university extension services; each guide page lists its sources.
 
 Plain-text copy of the reference tables on https://potsungarden.github.io/pot-sizes-for-balcony-vegetables.html and https://potsungarden.github.io/balcony-sun-hours-what-to-grow.html, plus key facts from https://potsungarden.github.io/vegetables-north-facing-balcony.html. Last updated 2026-11-03.
 
